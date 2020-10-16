@@ -1,0 +1,1 @@
+We see three main types of software maintenance Fault repairs, environmental adaptation, and functionality addition. these are sometimes difficult to distinguish between because in any of these situations the software is becoming more user friendly and technically adding features to the software in the form of various things.
