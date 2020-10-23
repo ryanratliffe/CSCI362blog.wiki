@@ -1,0 +1,1 @@
+18.4) makeCalculator() would create a simple interface to plug in the necessary variable inputs, then calculate() would put those variables into the equation and update the result value. The result would then be read back to the user at the completion of the calculation.
