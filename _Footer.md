@@ -1,1 +1,1 @@
-this is the culmination of all of my classwork in my Computer science class for Software Engineering
+this is the culmination of all of my classwork in my Computer science class for Software Engineering. Click the Pages dropdown menu to see any of the assignments you wish to see.
