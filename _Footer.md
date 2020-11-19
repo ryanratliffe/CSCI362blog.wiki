@@ -1,1 +1,1 @@
-[This](https://github.com/ryanratliffe/CSCI362blog/blob/master/HW19.pdf) is the culmination of all of my classwork in my Computer science class for Software Engineering. Click the Pages dropdown menu to see any of the assignments you wish to see.
+This is the culmination of all of my classwork in my Computer science class for Software Engineering. Click the Pages dropdown menu to see any of the assignments you wish to see.
